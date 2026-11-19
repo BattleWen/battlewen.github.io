@@ -22,7 +22,7 @@ redirect_from:
 <div style='margin-top: 30pt'></div>
 
 <h2 id="-news">🔥 News</h2>
-- <p style='text-align:justify'><i>[Feb. 2026]</i>: &#127881; Our paper (<a href="https://arxiv.org/pdf/2611.22278"><em>DACE</em></a>) has been accepted by <span style="color: red;">NeurIPS 2026</span>.</p>
+- <p style='text-align:justify'><i>[Sep. 2026]</i>: &#127881; Our paper (<a href="https://arxiv.org/pdf/2611.22278"><em>DACE</em></a>) has been accepted by <span style="color: red;">NeurIPS 2026</span>.</p>
 - <p style='text-align:justify'><i>[May. 2026]</i>: &#127881; Two papers (<a href="https://arxiv.org/pdf/2602.01539"><em>MAGIC</em></a>, <a href="http://arxiv.org/abs/2605.01899"><em>PIA</em></a>) have been accepted by <span style="color: red;">ICML 2026</span>.</p>
 - <p style='text-align:justify'><i>[Feb. 2026]</i>: &#127881; Our paper (<a href="https://zhongan-wang.github.io/VAST/"><em>VAST</em></a>) has been accepted by <span style="color: red;">CVPR 2026</span>.</p>
 - <p style='text-align:justify'><i>[Sep. 2025]</i>: &#127881; Our paper (<a href="https://openreview.net/pdf?id=ur295YVtmt"><em>ReMA</em></a>) has been accepted by <span style="color: red;">NeurIPS 2025</span>.</p>
