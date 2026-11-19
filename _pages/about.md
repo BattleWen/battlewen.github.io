@@ -217,6 +217,19 @@ Pattern Recognition (PR), 112177, 2025
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS</div><img src='images/dace_workflow.png' alt="DACE" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[DACE: Diversity-Driven Adversarial Co-Evolution for Robust LLM Safety Alignment](https://neurips.cc/virtual/2026/loc/paris/poster/154329)
+
+Peng Yu, **Xiaoyu Wen**, Zhida He, Ziyuan Zhou, Han Qi, Shao Zhang, Qiaosheng Zhang&dagger;, Ying Wen&dagger;, Chaochao Lu&dagger;
+
+Neural Information Processing Systems (NeurIPS), 2026
+
+<p class="paper-links"><a href="https://arxiv.org/pdf/2611.22278">[<strong>Paper</strong>]</a> <a href="https://github.com/PursuitYP/DACE-NeurIPS">[<strong>Code</strong>]</a> <span class="paper-tier-group"><span class="paper-tier paper-tier--ccf-a"><i class="fas fa-capsules" aria-hidden="true"></i> CCF-A</span></span> {% include github-star-badge.html repo="PursuitYP/DACE-NeurIPS" %}</p>
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arxiv preprint</div><img src='images/fair-asr.png' alt="Fair-ASR" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
