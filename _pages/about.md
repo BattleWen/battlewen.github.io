@@ -232,19 +232,6 @@ Neural Information Processing Systems (NeurIPS), 2026
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arxiv preprint</div><img src='images/fair-asr.png' alt="Fair-ASR" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Fair ASR: Re-Evaluating Black-Box Jailbreaks under Shared Target-Call Budgets](https://arxiv.org/pdf/2608.17360)
-
-Zhida He, **Xiaoyu Wen**, Han Qi, Ziyuan Zhou, Peng Yu, Jiajia Li, Chaochao Lu, Qiaosheng Zhang&dagger;
-
-arxiv preprint, 2026
-
-<p class="paper-links"><a href="https://arxiv.org/pdf/2608.17360">[<strong>Paper</strong>]</a> <a href="https://github.com/xsddys/Fair-ASR">[<strong>Code</strong>]</a> {% include github-star-badge.html repo="xsddys/Fair-ASR" %}</p>
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arxiv preprint</div><img src='images/agentsafeevo.png' alt="AgentSafeEvo" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -255,6 +242,19 @@ Chenxu Wang, **Xiaoyu Wen**, Han Qi, Ziyuan Zhou, Chaochao Lu, Qiaosheng Zhang&d
 International Conference on Learning Representations (ICLR), 2027
 
 <p class="paper-links"><a href="https://arxiv.org/pdf/2610.19422">[<strong>Paper</strong>]</a> <a href="https://github.com/lalalamdbf/AgentSafeEvo">[<strong>Code</strong>]</a> {% include github-star-badge.html repo="lalalamdbf/AgentSafeEvo" %}</p>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arxiv preprint</div><img src='images/fair-asr.png' alt="Fair-ASR" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Fair ASR: Re-Evaluating Black-Box Jailbreaks under Shared Target-Call Budgets](https://arxiv.org/pdf/2608.17360)
+
+Zhida He, **Xiaoyu Wen**, Han Qi, Ziyuan Zhou, Peng Yu, Jiajia Li, Chaochao Lu, Qiaosheng Zhang&dagger;
+
+arxiv preprint, 2026
+
+<p class="paper-links"><a href="https://arxiv.org/pdf/2608.17360">[<strong>Paper</strong>]</a> <a href="https://github.com/xsddys/Fair-ASR">[<strong>Code</strong>]</a> {% include github-star-badge.html repo="xsddys/Fair-ASR" %}</p>
 </div>
 </div>
 
