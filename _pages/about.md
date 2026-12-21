@@ -241,7 +241,7 @@ Chenxu Wang, **Xiaoyu Wen**, Han Qi, Ziyuan Zhou, Chaochao Lu, Qiaosheng Zhang&d
 
 International Conference on Learning Representations (ICLR), 2027
 
-<p class="paper-links"><a href="https://arxiv.org/pdf/2610.19422">[<strong>Paper</strong>]</a> <a href="https://github.com/lalalamdbf/AgentSafeEvo">[<strong>Code</strong>]</a> {% include github-star-badge.html repo="lalalamdbf/AgentSafeEvo" %}</p>
+<p class="paper-links"><a href="https://arxiv.org/pdf/2610.19422">[<strong>Paper</strong>]</a> <a href="https://github.com/lalalamdbf/AgentSafeEvo">[<strong>Code</strong>]</a> <span class="paper-tier-group"><span class="paper-tier paper-tier--ccf-a"><i class="fas fa-capsules" aria-hidden="true"></i> CCF-A</span></span> {% include github-star-badge.html repo="lalalamdbf/AgentSafeEvo" %}</p>
 </div>
 </div>
 
